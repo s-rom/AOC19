@@ -74,6 +74,7 @@ namespace intcode
             case Mode::IMMEDIATE: return "";
             case Mode::POSITION: return "@";
             case Mode::RELATIVE: return "R";
+            default: return "";
         }
     }
 
